@@ -20,6 +20,30 @@ export default function Events() {
         expiry: "2026-11-15",
         image: "/events/uce8.png"
     },
+    {
+        title: "Vinayagar Sashti Begins",
+        date: "25th November 2026",
+        expiry: "2026-11-25",
+        image: "/events/uce9.png"
+    },
+    {
+        title: "Gajamuha Samharam",
+        date: "14th December 2026",
+        expiry: "2026-12-14",
+        image: "/events/uce10.png"
+    },
+    {
+        title: "Sathya Narayana Pooja",
+        date: "23rd December 2026",
+        expiry: "2026-12-23",
+        image: "/events/uce11.png"
+    },
+    {
+        title: "Ayyappa Mandala Poorthi",
+        date: "26th December 2026",
+        expiry: "2026-12-26",
+        image: "/events/uce12.png"
+    },
   ];
   
   const today = new Date();
