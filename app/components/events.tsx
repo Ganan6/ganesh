@@ -2,22 +2,11 @@ import React from "react";
 
 export default function Events() {
   const eventsData = [
+    
     {
-        title: "Diwali",
-        date: "08th November 2026",
-        expiry: "2026-11-08",
-        image: "/events/uce5.png"
-    },
-    {
-        title: "Ketharagowri Viratha Poorththi",
-        date: "08th November 2026",
-        expiry: "2026-11-08",
-        image: "/events/uce4.png"
-    },
-    {
-        title: "Kanthasashti Viratham",
-        date: "9-15 November 2026",
-        expiry: "2026-11-15",
+        title: "Karthigai Deepam",
+        date: "24th November 2026",
+        expiry: "2026-11-24",
         image: "/events/uce8.png"
     },
     {
@@ -33,10 +22,34 @@ export default function Events() {
         image: "/events/uce10.png"
     },
     {
+        title: "Thiruvempavai Start",
+        date: "16th December 2026",
+        expiry: "2026-12-16",
+        image: "/events/uce1.png"
+    },
+    {
+        title: "Vaikunda Ekathasi",
+        date: "20th December 2026",
+        expiry: "2026-12-20",
+        image: "/events/uce13.png"
+    },
+    {
         title: "Sathya Narayana Pooja",
         date: "23rd December 2026",
         expiry: "2026-12-23",
         image: "/events/uce11.png"
+    },
+    {
+        title: "Aaruthra Dharshan",
+        date: "24th December 2026",
+        expiry: "2026-12-24",
+        image: "/events/uce14.png"
+    },
+    {
+        title: "Vinayagar Kathai Poorthi",
+        date: "25th December 2026",
+        expiry: "2026-12-25",
+        image: "/events/uce15.png"
     },
     {
         title: "Ayyappa Mandala Poorthi",
