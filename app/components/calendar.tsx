@@ -58,7 +58,26 @@ const events: EventType[] = [
   { date: "2026-12-14", title: "Gajamuka Samharam" },
   { date: "2026-12-15", title: "Vinayagar Sashti" },
   { date: "2026-12-20", title: "Vaikunta Ekadasi" },
-  { date: "2026-12-24", title: "Arudra Darisanam" }
+  { date: "2026-12-24", title: "Arudra Darisanam" },
+  { date: "2027-02-03", title: "Prathosham" },
+  { date: "2027-02-06", title: "Amavasai" },
+  { date: "2027-02-10", title: "Chathurthi" },
+  { date: "2027-02-18", title: "Prathosham" },
+  { date: "2027-02-20", title: "Poornima\nSathyanarayana Pooja" },
+  { date: "2027-02-23", title: "Sangadahara Chathurthi" },
+  { date: "2027-03-05", title: "Prathosham" },
+  { date: "2027-03-06", title: "Mahasivarathri" },
+  { date: "2027-03-07", title: "Amavasai" },
+  { date: "2027-03-11", title: "Chathurthi" },
+  { date: "2027-03-19", title: "Prathosham" },
+  { date: "2027-03-21", title: "Poornima\nSathyanarayana Pooja" },
+  { date: "2027-03-22", title: "Panguni Uththaram" },
+  { date: "2027-03-25", title: "Sangadakara Chathurthi" },
+  { date: "2027-04-04", title: "Prathosham" },
+  { date: "2027-04-06", title: "Amavasai" },
+  { date: "2027-04-07", title: "Ugadi" },
+  { date: "2027-04-10", title: "Chathurthi" },
+  { date: "2027-04-14", title: "Tamil New Year\nRamanavami" }
 ];
 
 export default function Calendar() {
