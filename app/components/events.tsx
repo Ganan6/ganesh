@@ -61,7 +61,7 @@ export default function Events() {
         title: "English New Year",
         date: "1st January 2027",
         expiry: "2027-01-01",
-        image: "/events/uce2.png"
+        image: "/events/uce3.png"
     },
   ];
   
