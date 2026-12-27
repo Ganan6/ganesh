@@ -57,6 +57,12 @@ export default function Events() {
         expiry: "2026-12-26",
         image: "/events/uce12.png"
     },
+    {
+        title: "English New Year",
+        date: "1st January 2027",
+        expiry: "2027-01-01",
+        image: "/events/uce2.png"
+    },
   ];
   
   const today = new Date();
